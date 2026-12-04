@@ -31,7 +31,8 @@ A web application for managing inventory and purchases, with offline functionali
 
 **Built with:** React, TypeScript, Vite
 
-[View repository](ADD_THE_PUBLIC_NEXOPOS_REPOSITORY_URL)
+[View App]((https://nexo-mocha-nine.vercel.app/))
+[View Repo]((https://github.com/JosueUribeUgalde/Nexo))
 
 ### ClimaApp — Climate Data Visualization
 
@@ -40,6 +41,7 @@ A university service-learning project that displays data collected from DHT11 se
 **Built with:** React, TypeScript, Vite, API integration
 
 The source code is private as part of the university project.
+[View Demo]((https://josue-uribe-ugalde-portafolio.vercel.app/#clima-app))
 
 ---
 
